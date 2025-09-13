@@ -1,0 +1,6 @@
+[workspace]
+members = [
+	"bootloader", "kernel",
+]
+[workspace.metadata.run-uefi]
+script = "run.sh"
